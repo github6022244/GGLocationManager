@@ -1,5 +1,5 @@
 PODS:
-  - GGLocationManager (0.1.0):
+  - GGLocationManager (0.1.2):
     - GGPermission/Location (~> 1.0.2)
   - GGPermission/Core (1.0.2):
     - GGWindowManager
@@ -21,10 +21,10 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  GGLocationManager: 57c7b2b0dc033db17a8251d9d93132e6aac3a5a9
+  GGLocationManager: 419c19f943a4419ec8c5d3d250310e40bcee645e
   GGPermission: 0ca4aff7c2c4e711a533413c92473b8035157579
   GGWindowManager: 8ac51a5fd7e30605ac7a2550eb3362bc9565f969
 
-PODFILE CHECKSUM: 0b3e11846fdce0462399a5125389b10fc1e7da00
+PODFILE CHECKSUM: 066ab978ea187cdc491f820d73376a5c5b3dd16c
 
 COCOAPODS: 1.17.0
